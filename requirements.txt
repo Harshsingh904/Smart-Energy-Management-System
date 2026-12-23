@@ -1,5 +1,6 @@
-tensorflow
+
 streamlit
+tensorflow
 numpy
 pandas
 scikit-learn
